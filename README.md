@@ -7,6 +7,9 @@ measurement itself. `noisyground` answers that second question from the data you
 the prediction, and nothing else. It estimates the fraction of genes for which the prediction beats the
 experimental data, and names the genes on which it is significantly better.
 
+> This is research code accompanying a paper. It is not an officially supported Bioptimus product, and it is
+> not part of Bioptimus's commercial offering (models, `bioptimus-sdk`).
+
 If the errors of the prediction `P` and of the measurement `O` are independent given the true expression `T`,
 
 ```
@@ -158,4 +161,4 @@ The code that reproduces the paper, built on this package, is in a separate repo
 
 ## License
 
-Apache License 2.0; see [LICENSE](./LICENSE).
+Apache License 2.0; see [LICENSE](./LICENSE). This is not an officially supported Bioptimus product.
