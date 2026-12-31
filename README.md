@@ -36,8 +36,8 @@ pip install noisyground            # the estimators and tests
 pip install "noisyground[plot]"    # or: the same, plus matplotlib for the plots
 ```
 
-Run one of the two. Until the package is on PyPI, install it from a clone of this repository with
-`pip install .` (or `pip install ".[plot]"`).
+Run one of the two. To work on the code itself, install it from a clone of this repository with
+`pip install -e ".[dev]"`, which adds pytest, black, isort and pylint.
 
 Python ≥ 3.9; depends on numpy, scipy and pandas only.
 
