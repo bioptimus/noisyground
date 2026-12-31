@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use noisyground, please cite the paper below."
+title: "noisyground: is a predictor more accurate than the noisy measurement it is evaluated against?"
+type: software
+authors:
+  - family-names: Vert
+    given-names: Jean-Philippe
+    affiliation: Bioptimus
+version: 0.1.0
+date-released: 2026-12-31
+license: Apache-2.0
+repository-code: "https://github.com/bioptimus/noisyground"
+url: "https://pypi.org/project/noisyground/"
+keywords:
+  - spatial transcriptomics
+  - measurement error
+  - statistics
+preferred-citation:
+  type: article
+  title: "Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?"
+  authors:
+    - family-names: Vert
+      given-names: Jean-Philippe
+      affiliation: Bioptimus
+  journal: bioRxiv
+  year: 2026
+  doi: 10.64898/2026.12.11.773232
+  url: "https://doi.org/10.64898/2026.12.11.773232"
