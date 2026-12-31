@@ -60,7 +60,7 @@ ng.regime_plot(results)                        # on what fraction of genes it wi
 ```
 
 A worked example on a public Visium slide, with a predictor that needs no model, is in
-[`examples/tutorial.ipynb`](examples/tutorial.ipynb) (runs in about two minutes).
+[`examples/tutorial.ipynb`](https://github.com/bioptimus/noisyground/blob/main/examples/tutorial.ipynb) (runs in about two minutes).
 
 ## The three scales
 
@@ -161,4 +161,4 @@ The code that reproduces the paper, built on this package, is in a separate repo
 
 ## License
 
-Apache License 2.0; see [LICENSE](./LICENSE). This is not an officially supported Bioptimus product.
+Apache License 2.0; see [LICENSE](https://github.com/bioptimus/noisyground/blob/main/LICENSE). This is not an officially supported Bioptimus product.
